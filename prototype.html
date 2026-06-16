@@ -1740,7 +1740,7 @@ function renderTreeSVG() {
   const maxDepth = flat.reduce((mx, n) => Math.max(mx, n.depth), 0);
   const W = Math.max(300, X0 + maxDepth * XSTEP + 210);
   const H = Y0 + flat.length * ROW + 6;
-  const svgTop = Y0 - 5; // sticky 하단과 첫 child 원 상단이 정확히 맞물리도록
+  const svgTop = Y0 - 18; // sticky 하단이 첫 child 텍스트/히트박스 영역까지 가리지 않도록
   const svgH = H - svgTop;
 
   function esc2(s){ return esc(s); }
